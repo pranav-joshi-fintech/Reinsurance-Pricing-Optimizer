@@ -1,0 +1,37 @@
+==========================================================================
+1.  EXCESS-OF-LOSS LAYER PRICING   (non-proportional)
+==========================================================================
+Book: 6 P&C lines x 5,000 scenarios (CAS Schedule P data)
+Tower attaches at 4,052, exhausts at 5,930 (4 layers)
+--------------------------------------------------------------------------
+               layer   pure prem   tech prem  rate on line
+        470 xs 4,052          62         123         26.2%
+        470 xs 4,521          30          96         20.4%
+        470 xs 4,991          15          83         17.6%
+        470 xs 5,460           5          65         13.8%
+--------------------------------------------------------------------------
+Total tower technical premium: 366
+99% expected shortfall of book loss:
+    gross 6,080  ->  net 4,266  (tail cut 1,814, 29.8%)
+==========================================================================
+
+==========================================================================
+2.  QUOTA-SHARE OPTIMIZATION   (CVaR-constrained LP)
+==========================================================================
+Minimize expected cost  s.t.  CVaR_95(net loss) <= 4,334
+--------------------------------------------------------------------------
+       PP Auto Comm AutoWorkers Co   Med MalOther Liab Prod Liab
+Cede (optimal)        0.0%     28.3%     26.1%      0.0%     25.3%     33.9%
+Cede (flat)          20.0%     20.0%     20.0%     20.0%     20.0%     20.0%
+Loading              14.8%     18.2%     18.7%     19.8%     22.0%     29.0%
+--------------------------------------------------------------------------
+                           Flat baseline       Optimized    Difference
+Expected retained loss          2,984.31        3,083.11        -98.80
+Reinsurance premium               892.74          786.57        106.17
+Expected total cost             3,877.05        3,869.67          7.38
+95% CVaR of net loss            4,334.13        4,334.13          0.00
+--------------------------------------------------------------------------
+Both meet the identical CVaR budget. The optimizer concentrates cession on the
+cheap-to-cede, heavy-tail lines instead of ceding every line equally,
+trimming expected cost by 7.38 (0.19%) for the same protection.
+==========================================================================

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# CAS data is downloaded automatically on first run
+data/
