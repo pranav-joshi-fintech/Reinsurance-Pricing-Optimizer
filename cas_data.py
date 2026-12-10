@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 """
 Real P&C loss data from the CAS Loss Reserving Database (NAIC Schedule P).
 

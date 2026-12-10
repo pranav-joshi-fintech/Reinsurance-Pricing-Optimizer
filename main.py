@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 """
 Reinsurance Pricing Optimizer  --  RUN THIS FILE.
 

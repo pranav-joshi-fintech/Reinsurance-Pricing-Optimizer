@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 """
 Excess-of-loss (XoL) layer pricing on a book's aggregate loss distribution.
 

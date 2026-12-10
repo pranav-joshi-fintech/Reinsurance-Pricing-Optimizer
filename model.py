@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 """
 Reinsurance retention / cession optimization  (CVaR-constrained LP)
 

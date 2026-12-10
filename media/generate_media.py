@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 """
 Build the artifacts in /media straight from the live project on real CAS data.
 

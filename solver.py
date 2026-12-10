@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 r"""
 LP solver for the CVaR-constrained reinsurance cession problem (model.py).
 

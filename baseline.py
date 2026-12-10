@@ -1,3 +1,4 @@
+# Reinsurance Pricing Optimizer - see README.md for an overview and how to run it.
 """
 Baseline reinsurance policy: a flat quota share across every line.
 
